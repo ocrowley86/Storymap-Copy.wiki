@@ -1,0 +1,1 @@
+## https://en.wikipedia.org/wiki/File:Trinity_College,_Hartford,_Conn_(NYPL_b12647398-67909)_(cropped).tiff 
